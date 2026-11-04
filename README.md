@@ -64,6 +64,7 @@ quanttide-meta-toolkit（元领域：标准字段/模型）
 | 领域层 | [`quanttide-docs-toolkit`](domains/quanttide-docs-toolkit) | 文档工程 |
 | 领域层 | [`quanttide-founder-toolkit`](defaults/quanttide-founder-toolkit) | 创始人标准库 |
 | 领域层 | [`quanttide-knowl-toolkit`](domains/quanttide-knowl-toolkit) | 知识工程 |
+| 领域层 | [`quanttide-market-toolkit`](domains/quanttide-market-toolkit) | 营销管理 |
 | 领域层 | [`quanttide-media-toolkit`](domains/quanttide-media-toolkit) | 媒体（Flutter） |
 | 领域层 | [`quanttide-product-toolkit`](domains/quanttide-product-toolkit) | 产品（Flutter） |
 | 领域层 | [`quanttide-project-toolkit`](domains/quanttide-project-toolkit) | 项目管理 |

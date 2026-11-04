@@ -46,3 +46,6 @@
 [submodule "adapters/quanttide-pi-toolkit"]
 	path = adapters/quanttide-pi-toolkit
 	url = https://github.com/quanttide/quanttide-pi-toolkit.git
+[submodule "domains/quanttide-market-toolkit"]
+	path = domains/quanttide-market-toolkit
+	url = https://github.com/quanttide/quanttide-market-toolkit.git
