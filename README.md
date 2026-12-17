@@ -55,6 +55,7 @@ quanttide-meta-toolkit（元领域：标准字段/模型）
 | 元领域层 | [`quanttide-meta-toolkit`](domains/quanttide-meta-toolkit) | 归纳特征——标准字段/模型（Summarize 模式） |
 | 应用层 | [`quanttide-tech-toolkit`](defaults/quanttide-tech-toolkit) | 跨业务、跨领域流程整合 |
 | 适配层 | [`quanttide-pi-toolkit`](adapters/quanttide-pi-toolkit) | Pi 智能体接入（适配轴） |
+| 适配层 | [`quanttide-terraform-toolkit`](adapters/quanttide-terraform-toolkit) | Terraform 适配（基础设施） |
 | 领域层 | [`quanttide-agent-toolkit`](domains/quanttide-agent-toolkit) | 智能体工程 |
 | 领域层 | [`quanttide-audit-toolkit`](domains/quanttide-audit-toolkit) | 审计领域数据模型 |
 | 领域层 | [`quanttide-connect-toolkit`](domains/quanttide-connect-toolkit) | 沟通工程 |
@@ -77,7 +78,7 @@ quanttide-meta-toolkit（元领域：标准字段/模型）
 quanttide-toolkit/
 ├── AGENTS.md                # 智能体约定
 ├── CONTRIBUTING.md          # 贡献指南
-├── adapters/                # 子模块：Pi 智能体（见上表）
+├── adapters/                # 子模块：适配层（见上表）
 ├── defaults/                # 子模块：tech、founder（见上表）
 ├── domains/                 # 子模块：各领域 toolkit（见上表）
 ├── LICENSE                  # MIT 许可证

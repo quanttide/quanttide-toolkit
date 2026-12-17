@@ -49,3 +49,6 @@
 [submodule "domains/quanttide-market-toolkit"]
 	path = domains/quanttide-market-toolkit
 	url = https://github.com/quanttide/quanttide-market-toolkit.git
+[submodule "adapters/quanttide-terraform-toolkit"]
+	path = adapters/quanttide-terraform-toolkit
+	url = https://github.com/quanttide/quanttide-terraform-toolkit.git

@@ -9,6 +9,8 @@
 
 ## 演进记录
 
+- 2026-12-18：在 `adapters/` 下挂载 `quanttide-terraform-toolkit`（Terraform 适配标准库）。
+
 - 2026-09-29：新增 `adapters/` 分区，挂载 `quanttide-pi-toolkit`（Pi 智能体接入）。分区由两个（domains、defaults）扩为三个。
 
 - 2026-08-10：创建 `quanttide-founder-toolkit` 与 `quanttide-tech-toolkit`（应用层），挂载入元仓库；`quanttide-knowl-toolkit` 迁至 quanttide 组织。
