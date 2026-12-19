@@ -31,27 +31,27 @@
 
 META 最重要的价值是独立快速迭代——元规范（统一概念、关系、抽象）不需要等待其他库，可以更快地独立更新。
 
-### INDEX 入口库
+### CORE 核心库
 
-`quanttide-index-toolkit` 继承 base 历史并推翻重写，是人和 AI 查找所有库的统一入口。它以 `quanttide` 名义发布（v0.2.0 起），`quanttide-*` 作为可选插件；不提供实际功能，可随时拆除，不构成单点。
+`quanttide-core-toolkit`（包名 `quanttide-core`）是各应用与工具共用的底层机制——本地目录、标准字段。它只放「每个应用都要自己写一遍、写出来还各不相同」的东西，不放领域模型，也不依赖任何 toolkit。
 
-整体的查找与依赖路径：
+查找与依赖路径：
 
 ```text
 用户 / AI
-    ↓ 查找
-quanttide-index-toolkit（入口）
-    ↓ 发现
+    ↓ 查找（看本仓包清单，入口不是库）
 quanttide-toolkit（元仓库：领域 toolkit 列表）
     ↓ 依赖（可选）
 quanttide-meta-toolkit（元领域：标准字段/模型）
+    ↓ 机制（可选）
+quanttide-core-toolkit（核心库：本地目录）
 ```
 
 ## 包清单
 
 | **层** | **库** | **定位** |
 |:--|:--|:--|
-| 入口层 | [`quanttide-index-toolkit`](domains/quanttide-index-toolkit) | 统一入口——人和 AI 从这里找到所有库 |
+| 核心层 | [`quanttide-core-toolkit`](domains/quanttide-core-toolkit) | 共通机制——本地目录与标准字段（包名 `quanttide-core`） |
 | 元领域层 | [`quanttide-meta-toolkit`](domains/quanttide-meta-toolkit) | 归纳特征——标准字段/模型（Summarize 模式） |
 | 应用层 | [`quanttide-tech-toolkit`](defaults/quanttide-tech-toolkit) | 跨业务、跨领域流程整合 |
 | 适配层 | [`quanttide-pi-toolkit`](adapters/quanttide-pi-toolkit) | Pi 智能体接入（适配轴） |

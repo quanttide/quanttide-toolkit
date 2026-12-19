@@ -9,6 +9,8 @@
 
 ## 演进记录
 
+- 2026-12-16：`quanttide-index-toolkit` 改组为 `quanttide-core-toolkit`（包名 `quanttide-core`）：入口层撤掉——索引不是库，找库入口是本仓包清单；core 只留各应用共用的机制（本地目录、标准字段），补齐 Go / TypeScript / Dart / Rust / React 五个语言包。
+
 - 2026-12-18：在 `adapters/` 下挂载 `quanttide-terraform-toolkit`（Terraform 适配标准库）。
 
 - 2026-09-29：新增 `adapters/` 分区，挂载 `quanttide-pi-toolkit`（Pi 智能体接入）。分区由两个（domains、defaults）扩为三个。

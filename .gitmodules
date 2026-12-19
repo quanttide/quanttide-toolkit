@@ -25,9 +25,9 @@
 [submodule "domains/quanttide-devops-toolkit"]
 	path = domains/quanttide-devops-toolkit
 	url = https://github.com/quanttide/quanttide-devops-toolkit.git
-[submodule "domains/quanttide-index-toolkit"]
-	path = domains/quanttide-index-toolkit
-	url = https://github.com/quanttide/quanttide-index-toolkit.git
+[submodule "domains/quanttide-core-toolkit"]
+	path = domains/quanttide-core-toolkit
+	url = https://github.com/quanttide/quanttide-core-toolkit.git
 [submodule "domains/quanttide-meta-toolkit"]
 	path = domains/quanttide-meta-toolkit
 	url = https://github.com/quanttide/quanttide-meta-toolkit.git
